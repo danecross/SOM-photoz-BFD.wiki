@@ -37,4 +37,18 @@ Arguments:
 
 Returns: None. Once this has been run, the user can access the ordered sample with the instance variable `som.grouped_by_cell`. 
 
+### **`SOM.classify(table)`**
+
+Classifies the table into SOM bins. 
+
+Arguments:
+- `table`: an astropy table with the same column naming scheme as the validation and training catalogs
+
+Returns: a list of cell assignments for each entry in the table
+
+### **`SOM.get(statistic, colname=None):`**
+
+### **`SOM.save(savepath='.')`**
+
+### **`load_SOM(savepath)`**
 
