@@ -87,7 +87,7 @@ print(mean_g.shape)
 
 > (10,10)
 
-This gives a `somres`x`somres` of the mean g-band value for each galaxy in each `SOM` cell. There are a few options for what aggreagation property you want as well as which column the user wants to aggregate over, detailed [here]().
+This gives a `somres`x`somres` of the mean g-band value for each galaxy in each `SOM` cell. There are a few options for what aggreagation property you want as well as which column the user wants to aggregate over, detailed [here](https://github.com/danecross/SOM-photoz-BFD/wiki/SOM-%E2%80%90-Function-Library#somgetstatistic-colnamenone).
 
 
 ## Saving and Reloading a `SOM`
