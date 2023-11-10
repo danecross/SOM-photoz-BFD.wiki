@@ -62,5 +62,30 @@ Once `train` has run, in a new session, the user can run:
 som = SOM(10, 'path/to/training/data.fits', 'path/to/validation/data.fits', analysis_output_path='analysis/output/path/')
 som.load()
 ```
-*Note that this loading process is different from the save/load process below.* This process refers solely to the save/load procedures for the interface between the `SOM` and `NoiseSOM` classes. Below details how to save the full `SOM` object. 
+**Note that this loading process is different from the save/load process below.** This process refers solely to the save/load procedures for the interface between the `SOM` and `NoiseSOM` classes. Below details how to save the full `SOM` object. 
+
+## `SOM` Validation
+
+Now that the SOM has been trained, the user can verify that the training worked using the validation data. To do this:
+```
+som.validate()
+```
+
+Once this function has assigned a wide cell to all of the galaxies in the validate set, it will save a file called `assignments.pkl` to the `analysis_output_path` if specified. If `validate` is called again, it will load those assignments instead of running the classification again. If you want to overwrite the current `assignments.pkl` file, you can instead run:
+```
+som.validate(overwrite=True)
+```
+
+## Saving and Reloading a `SOM`
+
+In order to save a `SOM` in its current state, run:
+```
+som.save("path/to/save/SOM.pkl")
+```
+
+And to load:
+```
+som = load_SOM("path/to/save/SOM.pkl")
+```
+
 
