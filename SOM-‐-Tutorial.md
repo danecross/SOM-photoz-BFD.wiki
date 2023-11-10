@@ -76,6 +76,20 @@ Once this function has assigned a wide cell to all of the galaxies in the valida
 som.validate(overwrite=True)
 ```
 
+## Tools for plotting validation results
+
+To ease the process of plotting cell aggregates, this module offers some shortcuts. For example, to ensure that the training was effective, the user can obtain color aggregates for each validated cell:
+
+```
+mean_g = som.get('mean','Mf_g') 
+print(mean_g.shape)
+```
+
+> (10,10)
+
+This gives a `somres`x`somres` of the mean g-band value for each galaxy in each `SOM` cell. There are a few options for what aggreagation property you want as well as which column the user wants to aggregate over, detailed [here]().
+
+
 ## Saving and Reloading a `SOM`
 
 In order to save a `SOM` in its current state, run:
