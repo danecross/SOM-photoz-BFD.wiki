@@ -1,0 +1,1 @@
+This class defines the training and validation of the Self-Organizing Maps which are the main engine behind this analysis. The training algorithm is the same implementation written by Gary Bernstein and described in detail in [](). This training algorithm which has been specially optimized to separate galaxy redshifts using fluxes. 
