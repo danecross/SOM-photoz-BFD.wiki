@@ -1,0 +1,22 @@
+Welcome to the SOM-photoz-BFD wiki! This wiki serves as full documentation for this pipeline. Each module listed below represents a step in the making of photometric redshift bins for galaxy surveys. The intended data flow is as follows:
+
+<img src="https://github.com/danecross/SOM-photoz-BFD/blob/main/pipeline/data_flow.png" width="1000">
+
+# Table of Contents
+
+1. **`Data Preparation`**
+- How the Data Should be Formatted
+2. **`SOM`**
+- Building Note: NoiseSOM
+- Tutorial
+- Function Library
+3. **`PZC`**
+- Tutorial
+- Function Library
+- Applying Weights 
+4. **`TomographicBins`**
+- Tutorial
+- Function Library
+5. **`pipeline_tools`**
+- Function Library
+- Note: When these functions are used in the `basic_pipeline`
