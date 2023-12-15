@@ -5,11 +5,11 @@ Welcome to the SOM-photoz-BFD wiki! This wiki serves as full documentation for t
 # Table of Contents
 
 1. **`Data Preparation`**
-- How the Data Should be Formatted
+- [How the Data Should be Formatted](https://github.com/danecross/SOM-photoz-BFD/wiki/Data-Preparation-%E2%80%90-How-the-Data-Should-be-Formatted)
 2. **`SOM`**
-- Building Note: NoiseSOM
-- Tutorial
-- Function Library
+- [Building Note: NoiseSOM](https://github.com/danecross/SOM-photoz-BFD/wiki/SOM-%E2%80%90-Building-Note)
+- [Tutorial](https://github.com/danecross/SOM-photoz-BFD/wiki/SOM-%E2%80%90-Tutorial)
+- [Function Library](https://github.com/danecross/SOM-photoz-BFD/wiki/SOM-%E2%80%90-Function-Library)
 3. **`PZC`**
 - Tutorial
 - Function Library
