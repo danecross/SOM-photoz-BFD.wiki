@@ -50,7 +50,7 @@ Full options for this function call are detailed in the [PZC function library]()
 
 To save the redshift mapping:
 ```
-pzc.save()
+pzc.save('path/to/save/files/')
 ```
 
-This will save the object to the default output path input in the beginning. If you want to save to a different path, put it in as an argument. 
+This will save the object to the output path specified in the arguments.  
