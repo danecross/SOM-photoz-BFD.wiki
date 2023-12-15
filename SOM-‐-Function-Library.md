@@ -51,9 +51,27 @@ Arguments:
 
 Returns: a list of cell assignments for each entry in the table
 
-### **`SOM.get(statistic, colname=None):`**
+### **`SOM.get(statistic, colname=None)`**
+
+Gets statistics for galaxies grouped into the same cell.
+
+Arguments:
+- `statistic` (str): can be `mean`, `std`, or `occupation`
+- `colname` (str, optional): name of the column you want to perform the statistic over. If occupation colname can be left as `None`
+
+Returns:
+A `somres`x`somres` numpy array of the aggregated column
 
 ### **`SOM.save(savepath='.')`**
 
+Saves the SOM to the specified path.
+
+Arguments:
+- `savepath` (str): the path to which to save the SOM file
+
 ### **`load_SOM(savepath)`**
 
+Loads a previously saved SOM.
+
+Arguments:
+- `savepath` (str): the path to which the SOM was saved
