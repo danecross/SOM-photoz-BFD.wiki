@@ -10,17 +10,12 @@ wide_SOM = load_SOM('path/to/saved/wide/SOM.pkl')
 deep_SOM = load_SOM('path/to/saved/deep/SOM.pkl')
 ```
 
-# Import Statement
+# Creating a `PZC` Instance
 
 To make a `PZC` object, import the appropriate library:
 
 ```
 from PZC import *
-```
 
-# Creating a `PZC` Instance
-
-```
 pzc = PZC(wide_SOM, deep_SOM, '.', 'path/to/cov_err_map.pkl')
-
 ```
