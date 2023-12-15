@@ -14,7 +14,11 @@ For this example, we will make a SOM with resolution of 10x10 cells.
 som = SOM(10, 'path/to/training/data.fits', 'path/to/validation/data.fits')
 ```
 
-With this line, a `SOM` has been initialized. This initialization loads the training and validation data, as well as making a `NoiseSOM` instance. The user can check that it has initialized correctly as follows:
+With this line, a `SOM` has been initialized. This initialization loads the training and validation data, as well as making a `NoiseSOM` instance. 
+
+>*Note on table headers:* the name of the flux and flux error/covariance columns will change between surveys. Also the use of covariances versus errors will change. In this vein, the user can alter the format of the column names and whether to use error or covariances. See the `col_fmt`, `cov_fmt`, and `err_fmt` arguments in the [constructor documentation](https://github.com/danecross/SOM-photoz-BFD/wiki/SOM-%E2%80%90-Function-Library#som__init__resolution-train_cat-validate_cat-analysis_output_pathnone) for further information.
+
+The user can check that it has initialized correctly as follows:
 
 ```
 print(som.train_sample)
