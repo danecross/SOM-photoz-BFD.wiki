@@ -1,5 +1,5 @@
 
-### **`SOM.__init__(resolution, train_cat, validate_cat, analysis_output_path=None)`**
+### **`SOM.__init__(resolution, train_cat, validate_cat, analysis_output_path=None, col_fmt="Mf_", cov_fmt="cov_Mf_", err_fmt=None)`**
 
 Initializer for a `SOM` object. 
 
@@ -8,6 +8,11 @@ Arguments:
 - `train_cat` (`str`): path to the randomly selected catalog for training the SOM
 - `validate_cat` (`str`): path to the randomly selected catalog for validating the SOM
 - `analysis_output_path` (`str`, optional): directory to save analysis outputs
+- *col_fmt (str): format for the flux columns the catalog
+- *cov_fmt (str): format for the flux covariance columns in the catalog (if errors not covariances, set this value to None)
+- *err_fmt (str): format for the flux error columns in the catalog (default None, if flux errors, set this value appropriately)
+
+>Note on flux column names: the `[col/cov/err]_fmt` arguments should denote the beginning of the flux column names. e.g. if the `col_fmt = "EX_FLUX_"` then the column for the g-band should be `"EX_FLUX_G"` or `"EX_FLUX_g"`
 
 Returns: Initialized `SOM` object
 
