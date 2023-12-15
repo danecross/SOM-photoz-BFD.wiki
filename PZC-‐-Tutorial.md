@@ -17,5 +17,40 @@ To make a `PZC` object, import the appropriate library:
 ```
 from PZC import *
 
-pzc = PZC(wide_SOM, deep_SOM, '.', 'path/to/cov_err_map.pkl')
+pzc = PZC(wide_SOM, deep_SOM, 'path/to/save/outputs/', 'path/to/cov_err_map.pkl')
 ```
+
+> *Note on the covariance/error map:* the covariance / error map should be a healpix map where each pixel is the average measured error for all of the galaxies within the pixel (in other words, a numpy 2d array with shape (`npix`, `n_widebands`)). If the map is an average of the errors (not the covariances) set the `use_covariances` flag in the above function call to `False`. 
+
+# Running the Simulations
+
+In order to generate the simulations, call:
+```
+pzc.generate_realizations()
+```
+
+Full options for this function call are detailed in the [PZC function library]().
+
+This will make a simulated wide field catalog from the deep data and the covariance / error map provided. This step takes on the order of hours for ~100 realizations and 10^5 deep galaxies. Once it has been run, the simulations are stored in the output directory specified at instantiation, called `simulations.fits`. Note that this will be a file ~`n_realizations` (default is 100) times larger than the input deep field catalog, so manage the storage accordingly. To reload the simulations use this function call:
+
+```
+pzc.load_realizations()
+```
+
+# Getting the Redshift Distributions for Wide Data
+
+Now that we have the simulations, we can make the transfer function and calculate wide data redshift mapping. To do this:
+```
+pzc.make_redshift_map()
+```
+
+Full options for this function call are detailed in the [PZC function library]().
+
+# Saving the results
+
+To save the redshift mapping:
+```
+pzc.save()
+```
+
+This will save the object to the default output path input in the beginning. If you want to save to a different path, put it in as an argument. 
