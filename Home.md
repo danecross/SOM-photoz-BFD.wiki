@@ -18,7 +18,7 @@ Welcome to the SOM-photoz-BFD wiki! This wiki serves as full documentation for t
 4. **`TomographicBins`**
 - [Methodology](https://github.com/danecross/SOM-photoz-BFD/wiki/TomographicBins-%E2%80%90-Methodology)
 - [Tutorial](https://github.com/danecross/SOM-photoz-BFD/wiki/TomographicBins-%E2%80%90-Tutorial)
-- Function Library
+- [Function Library](https://github.com/danecross/SOM-photoz-BFD/wiki/TomographicBins-%E2%80%90-Function-Library)
 5. **`pipeline_tools`**
 - Function Library
 - Note: When these functions are used in the `basic_pipeline`
