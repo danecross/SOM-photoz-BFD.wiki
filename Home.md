@@ -17,7 +17,7 @@ Welcome to the SOM-photoz-BFD wiki! This wiki serves as full documentation for t
 - Applying Weights 
 4. **`TomographicBins`**
 - [Methodology](https://github.com/danecross/SOM-photoz-BFD/wiki/TomographicBins-%E2%80%90-Methodology)
-- Tutorial
+- [Tutorial](https://github.com/danecross/SOM-photoz-BFD/wiki/TomographicBins-%E2%80%90-Tutorial)
 - Function Library
 5. **`pipeline_tools`**
 - Function Library
