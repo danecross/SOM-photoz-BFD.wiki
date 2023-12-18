@@ -14,7 +14,7 @@ Args:
 
 *Note on covariance input: should be a pickled, a numpy matrix with dimensions (npix,4)`
 
-### **`generate_realizations(self, mask_SN=(7,200))`**
+### **`PZC.generate_realizations(self, mask_SN=(7,200))`**
 
 Get/generate the wide map realizations for making the transfer function.
 
@@ -23,14 +23,14 @@ Arguments
 
 Output: Saves the simulated catalog to the outpath in an `astropy` table format called `simulations.fits`
 
-### **`load_realizations(self, alternate_save_path=None)`**
+### **`PZC.load_realizations(self, alternate_save_path=None)`**
 
 Loads the wide-field realizations that were previously generated.
 
 Arguments:
 - alternate_save_path (str, optional): if not None, will load the simulations table specified. If left to default value, will load the `simulations.fits` file in the save path.
 
-### **`make_redshift_map(self, weights=None, zmax=4)`**
+### **`PZC.make_redshift_map(self, weights=None, zmax=4)`**
 
 Calculates p(z|chat) (after the simulations have been created). 
 
