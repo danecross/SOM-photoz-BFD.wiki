@@ -13,7 +13,7 @@ Welcome to the SOM-photoz-BFD wiki! This wiki serves as full documentation for t
 3. **`XferFn`**
 - Gaussian Transfer Function
     - [Gaussian Transfer Function Methodology](https://github.com/danecross/SOM-photoz-BFD/wiki/PZC-%E2%80%90-Methodology)
-    - Tutorial
+    - [Tutorial](https://github.com/danecross/SOM-photoz-BFD/wiki/Gaussian-Transfer-Function-%E2%80%90-Tutorial)
 - External Transfer Function
     - External Transfer Function Methodology
     - Tutorial
