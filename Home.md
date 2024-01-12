@@ -10,22 +10,23 @@ Welcome to the SOM-photoz-BFD wiki! This wiki serves as full documentation for t
 - [Building Note: NoiseSOM](https://github.com/danecross/SOM-photoz-BFD/wiki/SOM-%E2%80%90-Building-Note)
 - [Tutorial](https://github.com/danecross/SOM-photoz-BFD/wiki/SOM-%E2%80%90-Tutorial)
 - [Function Library](https://github.com/danecross/SOM-photoz-BFD/wiki/SOM-%E2%80%90-Function-Library)
-3. **`PZC`**
-- Inheritance Structure
+3. **`XferFn`**
+- Note on Interface Structure
 - Gaussian Transfer Function
     - [Gaussian Transfer Function Methodology](https://github.com/danecross/SOM-photoz-BFD/wiki/PZC-%E2%80%90-Methodology)
     - Tutorial
 - External Transfer Function
     - External Transfer Function Methodology
     - Tutorial
+4. **`PZC`**
 - Making the Redshift Map
     - [Tutorial](https://github.com/danecross/SOM-photoz-BFD/wiki/PZC-%E2%80%90-Tutorial)
 - [Function Library](https://github.com/danecross/SOM-photoz-BFD/wiki/PZC-%E2%80%90-Function-Library)
 - Applying Weights 
-4. **`TomographicBins`**
+5. **`TomographicBins`**
 - [Methodology](https://github.com/danecross/SOM-photoz-BFD/wiki/TomographicBins-%E2%80%90-Methodology)
 - [Tutorial](https://github.com/danecross/SOM-photoz-BFD/wiki/TomographicBins-%E2%80%90-Tutorial)
 - [Function Library](https://github.com/danecross/SOM-photoz-BFD/wiki/TomographicBins-%E2%80%90-Function-Library)
-5. **`pipeline_tools`**
+6. **`pipeline_tools`**
 - Function Library
 - Note: When these functions are used in the `basic_pipeline`
