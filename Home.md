@@ -11,7 +11,6 @@ Welcome to the SOM-photoz-BFD wiki! This wiki serves as full documentation for t
 - [Tutorial](https://github.com/danecross/SOM-photoz-BFD/wiki/SOM-%E2%80%90-Tutorial)
 - [Function Library](https://github.com/danecross/SOM-photoz-BFD/wiki/SOM-%E2%80%90-Function-Library)
 3. **`XferFn`**
-- Note on Interface Structure
 - Gaussian Transfer Function
     - [Gaussian Transfer Function Methodology](https://github.com/danecross/SOM-photoz-BFD/wiki/PZC-%E2%80%90-Methodology)
     - Tutorial
