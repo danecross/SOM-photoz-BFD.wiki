@@ -16,7 +16,7 @@ Welcome to the SOM-photoz-BFD wiki! This wiki serves as full documentation for t
     - [Tutorial](https://github.com/danecross/SOM-photoz-BFD/wiki/Gaussian-Transfer-Function-%E2%80%90-Tutorial)
 - External Transfer Function
     - [External Transfer Function Methodology](https://github.com/danecross/SOM-photoz-BFD/wiki/External-Transfer-Function-%E2%80%90-Methodology)
-    - Tutorial
+    - [Tutorial](https://github.com/danecross/SOM-photoz-BFD/wiki/External-Transfer-Function-%E2%80%90-Tutorial)
 4. **`PZC`**
 - Making the Redshift Map
     - [Tutorial](https://github.com/danecross/SOM-photoz-BFD/wiki/PZC-%E2%80%90-Tutorial)
