@@ -1,21 +1,13 @@
-Here we discuss how to make the redshift map once the transfer function has been built. 
-
-# Preliminaries
-
-First, follow the [`GaussianXfer` tutorial](https://github.com/danecross/SOM-photoz-BFD/wiki/Gaussian-Transfer-Function-%E2%80%90-Tutorial) or the [`ExternalXfer` tutorial]() for making the transfer function. The transfer function initialization should look something like this:
-
-```
-xfer_fn = xxxxXfer(*args, **kwargs)
-```
+Here we discuss how to make the redshift map once the transfer function has been built. This module should only be used once the deep and wide SOMs are acceptable and once the simulations have been generated and classified by the SOMs. 
 
 # Initialize a `PZC` object
-
-Once the transfer function has been initialized, initialize a `PZC` object as follows:
 
 ```
 from PZC import PZC, load_PZC
 
-pzc = PZC(xfer_fn, 'path/to/output/')
+wideSOM_res = 10
+deepSOM_res = 10
+pzc = PZC('path/to/simulations.fits', 'path/to/redshift_catalog.fits', 'path/to/output/', wideSOM_res, deepSOM_res)
 ```
 
 # Getting the Redshift Distributions for Wide Data
