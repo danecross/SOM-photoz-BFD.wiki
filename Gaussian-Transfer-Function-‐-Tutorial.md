@@ -19,7 +19,7 @@ In order to generate the simulations, call:
 xfer_fn.generate_realizations()
 ```
 
-Full options for this function call are detailed in the [GaussianXfer function library]().
+Full options for this function call are detailed in the [GaussianXfer function library](https://github.com/danecross/SOM-photoz-BFD/wiki/Gaussian-Simulations-%E2%80%90-Function-Library).
 
 This will make a simulated wide field catalog from the deep data and the covariance / error map provided. This step takes very little time to run, but it does not classify the simulations. Once it has been run, the simulations are stored in the output directory specified at instantiation, called `simulations.fits`. Note that this will be a file ~`n_realizations` (default is 100) times larger than the input deep field catalog, so manage the storage accordingly. To reload the simulations use this function call:
 
