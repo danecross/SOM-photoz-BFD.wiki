@@ -1,4 +1,4 @@
-Here we will go through how to use this github to make a gaussian transfer function. 
+Here we will go through how to use this github to make a gaussian transfer function. Note that you do not need to have trained SOMs to make these simulations. 
 
 # Constructing a `GaussianXfer` object
 
