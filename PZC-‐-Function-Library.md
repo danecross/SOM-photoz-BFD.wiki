@@ -1,5 +1,5 @@
 
-### **`PZC.train()__init__(simulations_path, redshift_catalog, outpath, wideSOM_res, deepSOM_res, redshift_colname='Z')`**
+### **`PZC.__init__(simulations_path, redshift_catalog, outpath, wideSOM_res, deepSOM_res, redshift_colname='Z')`**
 
 Constructor for PZC class. 
 
