@@ -14,7 +14,7 @@ Welcome to the SOM-photoz-BFD wiki! This wiki serves as full documentation for t
 - Gaussian Transfer Function
     - [Gaussian Transfer Function Methodology](https://github.com/danecross/SOM-photoz-BFD/wiki/Gaussian-Transfer-Function-%E2%80%90-Methodology)
     - [Tutorial](https://github.com/danecross/SOM-photoz-BFD/wiki/Gaussian-Transfer-Function-%E2%80%90-Tutorial)
-    - Function Library
+    - [Function Library](https://github.com/danecross/SOM-photoz-BFD/wiki/Gaussian-Simulations-%E2%80%90-Function-Library)
 - External Transfer Function
     - [External Transfer Function Methodology](https://github.com/danecross/SOM-photoz-BFD/wiki/External-Transfer-Function-%E2%80%90-Methodology)
     - [Tutorial](https://github.com/danecross/SOM-photoz-BFD/wiki/External-Transfer-Function-%E2%80%90-Tutorial)
