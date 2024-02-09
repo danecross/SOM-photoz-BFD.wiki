@@ -10,7 +10,7 @@ Welcome to the SOM-photoz-BFD wiki! This wiki serves as full documentation for t
 - [Building Note: NoiseSOM](https://github.com/danecross/SOM-photoz-BFD/wiki/SOM-%E2%80%90-Building-Note)
 - [Tutorial](https://github.com/danecross/SOM-photoz-BFD/wiki/SOM-%E2%80%90-Tutorial)
 - [Function Library](https://github.com/danecross/SOM-photoz-BFD/wiki/SOM-%E2%80%90-Function-Library)
-3. **`Gaussian Transfer Function`**
+3. **`GaussianSims`**
 - [Gaussian Transfer Function Methodology](https://github.com/danecross/SOM-photoz-BFD/wiki/Gaussian-Transfer-Function-%E2%80%90-Methodology)
 - [Tutorial](https://github.com/danecross/SOM-photoz-BFD/wiki/Gaussian-Transfer-Function-%E2%80%90-Tutorial)
 - [Function Library](https://github.com/danecross/SOM-photoz-BFD/wiki/Gaussian-Simulations-%E2%80%90-Function-Library)
