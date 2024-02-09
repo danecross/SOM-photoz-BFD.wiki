@@ -26,5 +26,5 @@ Welcome to the SOM-photoz-BFD wiki! This wiki serves as full documentation for t
 6. **`pipeline_tools`**
 - [Function Library](https://github.com/danecross/SOM-photoz-BFD/wiki/Pipeline-Tools-%E2%80%90-Function-Library)
 7. Making the Pipeline
-- Basic Pipeline
-- Parallelization Notes
+- [Basic Pipeline](https://github.com/danecross/SOM-photoz-BFD/wiki/Basic-Pipeline)
+- [Parallelization Notes](https://github.com/danecross/SOM-photoz-BFD/wiki/Parallelized-Pipeline)
