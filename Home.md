@@ -29,4 +29,4 @@ Welcome to the SOM-photoz-BFD wiki! This wiki serves as full documentation for t
 - [Function Library](https://github.com/danecross/SOM-photoz-BFD/wiki/TomographicBins-%E2%80%90-Function-Library)
 6. **`pipeline_tools`**
 - [Function Library](https://github.com/danecross/SOM-photoz-BFD/wiki/Pipeline-Tools-%E2%80%90-Function-Library)
-- Note: When these functions are used in the `basic_pipeline`
+- Examples
